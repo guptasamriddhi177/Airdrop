@@ -19,7 +19,7 @@ It keeps tabs on environmental changes, detects unusual patterns and sends alert
 - Offline data logging
 - Experimental risk scoring (0 to 100)
 
-  <img width="720" height="510" alt="813e63dc-a6cc-42ea-9701-085cc16110a7_thumb" src="https://github.com/user-attachments/assets/4c2cbab8-1a5c-4040-b070-b9014a77acc9" />
+  <img width="719" height="528" alt="a0e548d1-ed86-4a3c-b847-40bb4d701651_thumb" src="https://github.com/user-attachments/assets/c1781e62-1f85-4f3d-b05c-5efbb6f950d4" />
 
 
 ## Hardware Setup
